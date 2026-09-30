@@ -1,29 +1,26 @@
-# Personal Website
+# mtang4.github.io
 
-This project is a personal website designed to showcase personal information and projects. It is built using HTML and CSS.
+My personal website, a single static page built with HTML, CSS and a bit of JavaScript. It's hosted on GitHub Pages.
 
-## Project Structure
+## Structure
 
 ```
-personal-website
-├── css
-│   └── styles.css
-├── index.html
-└── README.md
+├── index.html       # Page content: header, hero, About, Projects, Contact
+├── css/styles.css   # All styling; colors, font sizes and spacing live in :root
+├── js/script.js     # Typing animation in the hero
+└── images/          # Profile photo
 ```
 
-## Files
+## Running locally
 
-- **index.html**: The main HTML document for the website, containing the structure of the webpage, including sections for personal information and project showcases.
-  
-- **css/styles.css**: The CSS file that defines the layout, colors, fonts, and overall appearance of the HTML elements.
+```
+python3 -m http.server 8000
+```
 
-## Setup Instructions
+Then open http://localhost:8000.
 
-1. Clone the repository to your local machine.
-2. Open the `index.html` file in your web browser to view the website.
-3. Modify the `css/styles.css` file to customize the appearance as desired.
+## Editing
 
-## Additional Information
-
-Feel free to add more projects or personal information to the `index.html` file as needed.
+- **Bio and contact:** Replace the `[Placeholder]` text in the `#about` and `#contact` sections of `index.html`.
+- **Projects:** Each project is one `<li class="project">` in `.project-list`. Copy a row to add more.
+- **Typing roles:** Edit the `roles` array at the top of `js/script.js`.

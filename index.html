@@ -3,51 +3,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Website</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <meta name="theme-color" content="#121211">
+    <title>Michelle Tang</title>
+    <meta name="description" content="Michelle Tang — software engineer, linguist, classical pianist, and film enthusiast.">
+    <meta property="og:title" content="Michelle Tang">
+    <meta property="og:description" content="Software engineer, linguist, classical pianist, and film enthusiast.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mtang4.github.io/">
+    <meta property="og:image" content="https://mtang4.github.io/images/pfp.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <header>
-        <div class="header-content">
-            <img src="images/pfp.jpg" alt="Michelle's Photo" class="profile-photo">
-            <div class="header-text">
-                <h1>Hi, I'm Michelle.</h1>
-                <h3>I'm a <span id="dynamic-text"></span><span class="cursor">|</span></h3>
-            </div>
-        </div>
+    <header class="site-header">
+        <a href="#top" class="site-name">Michelle Tang</a>
         <nav>
             <ul>
+                <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
-    
-    <section id="projects">
-        <h2>Projects</h2>
-        <div class="projects-grid">
-            <div class="project-card">
-                <img src="images/proj1-temp.jpg" alt="Project 1 Thumbnail" class="project-thumbnail">
-                <div class="project-info">
-                    <h3>Project 1</h3>
-                    <p>Description of Project 1.</p>
-                </div>
+
+    <main id="top">
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Hi, I'm Michelle.</h1>
+                <p class="tagline">I'm a <span id="dynamic-text"></span><span class="cursor" aria-hidden="true">|</span></p>
             </div>
-            <div class="project-card">
-                <img src="images/proj2-temp.jpg" alt="Project 2 Thumbnail" class="project-thumbnail">
-                <div class="project-info">
-                    <h3>Project 2</h3>
-                    <p>Description of Project 2.</p>
-                </div>
+            <img src="images/pfp.jpg" alt="Photo of Michelle" class="profile-photo">
+        </section>
+
+        <section id="about" class="section">
+            <p class="label">[ About ]</p>
+            <div class="section-body">
+                <p class="lead">[Placeholder] A short bio, two to four sentences. Who you are, what you work on, and what you care about.</p>
+                <p>[Placeholder] An optional second paragraph, like what you're doing now or what you're curious about outside of work.</p>
             </div>
-            <!-- Add more project cards as needed -->
-        </div>
-    </section>
-    
-    <footer>
-        <p>&copy; [Year] [Your Name]. All rights reserved.</p>
+        </section>
+
+        <section id="projects" class="section">
+            <p class="label">[ Projects ]</p>
+            <ol class="project-list">
+                <li class="project">
+                    <span class="project-num">01</span>
+                    <a href="#" class="project-name">Project One</a>
+                    <span class="project-desc">One line on what it is and what it does.</span>
+                    <span class="project-year">2026</span>
+                </li>
+                <li class="project">
+                    <span class="project-num">02</span>
+                    <a href="#" class="project-name">Project Two</a>
+                    <span class="project-desc">One line on what it is and what it does.</span>
+                    <span class="project-year">2025</span>
+                </li>
+                <li class="project">
+                    <span class="project-num">03</span>
+                    <a href="#" class="project-name">Project Three</a>
+                    <span class="project-desc">One line on what it is and what it does.</span>
+                    <span class="project-year">2024</span>
+                </li>
+            </ol>
+        </section>
+
+        <section id="contact" class="section">
+            <p class="label">[ Contact ]</p>
+            <div class="section-body">
+                <p class="lead">[Placeholder] I'm always happy to talk about new projects, ideas, or anything else. Feel free to say hello.</p>
+                <dl class="contact-list">
+                    <div>
+                        <dt>Email</dt>
+                        <dd><a href="mailto:you@example.com">you@example.com</a></dd>
+                    </div>
+                    <div>
+                        <dt>GitHub</dt>
+                        <dd><a href="https://github.com/mtang4">github.com/mtang4</a></dd>
+                    </div>
+                    <div>
+                        <dt>LinkedIn</dt>
+                        <dd><a href="#">linkedin.com/in/[placeholder]</a></dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Michelle Tang</p>
     </footer>
 
     <script src="js/script.js"></script>
