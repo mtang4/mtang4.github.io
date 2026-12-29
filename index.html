@@ -15,15 +15,24 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
+    <script>
+        // Set the theme before the page paints: light unless the visitor chose dark before
+        (function () {
+            var saved = null;
+            try { saved = localStorage.getItem("theme"); } catch (e) {}
+            document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
+        })();
+    </script>
 </head>
 <body>
     <header class="site-header">
-        <a href="#top" class="site-name">Michelle Tang</a>
-        <nav>
+        <div class="header-item"><a href="#top">Michelle Tang</a></div>
+        <nav class="header-item">
             <ul>
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <li><button type="button" class="theme-toggle" aria-label="Dark mode"></button></li>
             </ul>
         </nav>
     </header>
@@ -40,8 +49,8 @@
         <section id="about" class="section">
             <p class="label">[ About ]</p>
             <div class="section-body">
-                <p class="lead">I'm a software engineer who likes using machine learning to solve something real. My favorite problems: medical imaging analysis and drug development, semantic and tone parsing to better understand the structure of language, AlphaGo. Seeing the world (and myself) be improved by AI, and not impeded by it.</p>
-                <p class="lead">Otherwise, I'm probably listening to tech house sets or rereading <em>Dune</em>.</p>
+                <p class="lead">I'm a backend software engineer and discriminative ML enthusiast (my views on generative models are ever-shifting, much like the models themselves). Fundamentally, I like using software to solve real, tangible problems—medical imaging analysis and drug development, semantic parsing for language understanding and preservation, AlphaGo. I hope to see the world (and myself) be sharpened by AI, and not dulled by it.</p>
+                <p class="lead">Otherwise, I'm probably listening to tech house sets, workshopping my Letterboxd reviews, or rereading <em>Dune</em>.</p>
             </div>
         </section>
 
@@ -49,24 +58,58 @@
             <p class="label">[ Projects ]</p>
             <ol class="project-list">
                 <li class="project">
-                    <span class="project-num">01</span>
-                    <a href="https://github.com/mtang4/isic-skin-lesion-classification" class="project-name">Skin Lesion Classification</a>
+                    <span class="project-name"><a href="https://github.com/mtang4/isic-skin-lesion-classification">Skin Lesion Classification</a></span>
                     <span class="project-desc">Teaching a DINOv2 vision model to tell eight kinds of skin lesions apart.</span>
                     <span class="project-year">2026</span>
                 </li>
                 <li class="project">
-                    <span class="project-num">02</span>
-                    <a href="https://github.com/mtang4/personal-crew" class="project-name">Personal Crew</a>
-                    <span class="project-desc">A small crew of AI agents that clone, set up, run, and review any repo for me.</span>
+                    <span class="project-name"><a href="https://github.com/mtang4/personal-crew">Personal Crew</a></span>
+                    <span class="project-desc">A small crew of AI agents that clone, set up, run, and review any repo.</span>
                     <span class="project-year">2026</span>
                 </li>
                 <li class="project">
-                    <span class="project-num">03</span>
-                    <a href="https://github.com/mtang4/cv-neuro" class="project-name">Multimodal Autism Diagnosis</a>
-                    <span class="project-desc">Deep multimodal learning for autism diagnosis, published in the <a href="https://doi.org/10.3390/jimaging6060047">Journal of Imaging</a> before I started college.</span>
+                    <span class="project-name"><a href="https://github.com/mtang4/cv-neuro">Multimodal Autism Diagnosis</a></span>
+                    <span class="project-desc">Deep multimodal learning for autism diagnosis, published in the <a href="https://doi.org/10.3390/jimaging6060047">Journal of Imaging</a>.</span>
                     <span class="project-year">2020</span>
                 </li>
             </ol>
+        </section>
+
+        <section id="experience" class="section">
+            <p class="label">[ Experience ]</p>
+            <ul class="project-list">
+                <li class="project">
+                    <span class="project-name">Goldman Sachs</span>
+                    <span class="project-desc">SWE @ Market Risk Engineering. Building and maintaining orchestration platforms for calculation and reporting of the firm's risk metrics.</span>
+                    <span class="project-year">2024–now</span>
+                </li>
+                <li class="project">
+                    <span class="project-name">Twitter</span>
+                    <span class="project-desc">SWE Intern @ Content Health. Architected and built an automated strike system to flag abusive tweets and restrict repeat offenders, improving overall platform health.</span>
+                    <span class="project-year">2022</span>
+                </li>
+                <li class="project">
+                    <span class="project-name">Vision &amp; Graphics Lab @ Columbia Engineering</span>
+                    <span class="project-desc">Preliminary research into 3D containment, modeling object permanence in vision models.</span>
+                    <span class="project-year">2021–22</span>
+                </li>
+                <li class="project">
+                    <span class="project-name">NIBIB @ NIH</span>
+                    <span class="project-desc">Deep learning for protein segmentation in fluorescence microscopy images.</span>
+                    <span class="project-year">2021</span>
+                </li>
+            </ul>
+        </section>
+
+        <section id="education" class="section">
+            <p class="label">[ Education ]</p>
+            <ul class="project-list">
+                <li class="project">
+                    <span class="project-name">Columbia University</span>
+                    <span class="project-desc">Computer Science &amp; Linguistics.</span>
+                    <span class="project-year">2020–24</span>
+                </li>
+            </ul>
         </section>
 
         <section id="contact" class="section">
