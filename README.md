@@ -5,7 +5,7 @@ My personal website, a single static page built with HTML, CSS and a bit of Java
 ## Structure
 
 ```
-├── index.html       # Page content: header, hero, About, Projects, Experience, Education, Contact
+├── index.html       # Page content: header, hero, About, Experience, Projects, Education, Contact
 ├── css/styles.css   # All styling; colors, font sizes and spacing live in :root
 ├── js/script.js     # Typing animation, scroll reveal, light/dark switch
 └── images/          # Profile photo
