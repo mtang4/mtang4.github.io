@@ -404,6 +404,13 @@ html:not([data-theme]) .theme-toggle {
         position: static;
     }
 
+    /* Scales with the screen so lines fill the column evenly on common phone widths.
+       "pretty" can shorten lines, which looks like a gap in a narrow column. */
+    .lead {
+        font-size: clamp(14.4px, calc(5.75vw - 6.3px), 19px);
+        text-wrap: wrap;
+    }
+
     .project {
         grid-template-columns: minmax(0, 1fr) auto;
         row-gap: 4px;
